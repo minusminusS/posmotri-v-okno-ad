@@ -51,8 +51,9 @@ ol {
 }
 
 .page {
-  display: grid;
-  place-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .content {
